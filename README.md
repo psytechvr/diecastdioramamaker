@@ -4,6 +4,10 @@
 
 **Your 1/64 cars deserve better than a shelf. Design their world, print it in 3D, and change it whenever the collection grows.**
 
+### [▶ Play it on Aleph](https://alephstore.app/#/game/b35618d4-2fed-4619-b5c2-ed245cda0468)
+
+Free, in your browser, with nothing to install. To export files for your 3D printer, [run it from this repo](#run-it).
+
 [Run it](#run-it) · [Your first module](#your-first-module) · [Printing guide](#printing-guide)
 
 You know the feeling. You hunt down the casting, open the box, admire it for a minute... and then it goes on the shelf, lined up with all the others.
@@ -58,7 +62,9 @@ Put a car in mid-jump on a tilting stand, inside a module or on its own base. Th
 
 ## Run it
 
-There is nothing to install or build.
+Just want to play? [Open it on Aleph](https://alephstore.app/#/game/b35618d4-2fed-4619-b5c2-ed245cda0468).
+
+To export STL and 3MF files, run your own copy. There is nothing to install or build.
 
 1. Download this repo with **Code > Download ZIP** and unzip it, or clone it:
 
