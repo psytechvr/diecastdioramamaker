@@ -83,8 +83,7 @@ let mt = 0; function say(s) { $('msg').textContent = s; clearTimeout(mt); mt = s
 async function save(filename, data) {
   if (dl) { try { await dl.save({ filename, data }); return true; } catch (e) { say(e.code === 'declined' ? L('Download cancelled.', 'Descarga cancelada.') : e.code === 'host_unavailable' ? L('This app can\'t save files. Open the page in a browser.', 'Esta app no puede guardar archivos. Abrí la página en un navegador.') : L('Couldn\'t download the file. Try again.', 'No se pudo bajar el archivo. Probá de nuevo.')); return false; } }
   if (inClaude) { say(L('Downloads aren\'t available in this view.', 'Las descargas no están disponibles en esta vista.')); return false; }
-  const a = document.createElement('a'); a.href = URL.createObjectURL(data instanceof Blob ? data : new Blob([data])); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); let framed = true; try { framed = window.self !== window.top; } catch { }
-  if (framed) { say(L('If the file didn\'t arrive, the site showing this app is blocking downloads.', 'Si el archivo no llegó, el sitio que muestra esta app está bloqueando las descargas.')); return false; } return true;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(data instanceof Blob ? data : new Blob([data])); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 9000); return true;
 }
 const slug = s => s.normalize('NFD').replace(/[^\w ]/g, '').trim().replace(/\s+/g, '-').slice(0, 40) || 'modulo';
 const fileOf = (t, x) => `${slug(t.cars[0].name || sceneName(t))}-${slug(sceneName(t))}.${x}`;
