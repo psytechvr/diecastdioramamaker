@@ -6,7 +6,7 @@
 
 ### [▶ Play it on Aleph](https://alephstore.app/#/game/b35618d4-2fed-4619-b5c2-ed245cda0468)
 
-Free, in your browser, with nothing to install. To export files for your 3D printer, [run it from this repo](#run-it).
+Free, in your browser, with nothing to install. Design your display and download the files for your 3D printer right there.
 
 [Run it](#run-it) · [Your first module](#your-first-module) · [Printing guide](#printing-guide)
 
@@ -62,9 +62,9 @@ Put a car in mid-jump on a tilting stand, inside a module or on its own base. Th
 
 ## Run it
 
-Just want to play? [Open it on Aleph](https://alephstore.app/#/game/b35618d4-2fed-4619-b5c2-ed245cda0468).
+The easiest way is to [open it on Aleph](https://alephstore.app/#/game/b35618d4-2fed-4619-b5c2-ed245cda0468).
 
-To export STL and 3MF files, run your own copy. There is nothing to install or build.
+You can also run your own copy. There is nothing to install or build.
 
 1. Download this repo with **Code > Download ZIP** and unzip it, or clone it:
 
