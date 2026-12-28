@@ -134,4 +134,4 @@ Plain JavaScript and [three.js](https://threejs.org), with no framework and no b
 
 Code comments are in Spanish.
 
-Third-party licenses are in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt). Diecast Diorama Maker isn't affiliated with any car or diecast brand.
+Third-party licenses are in [lib/THIRD_PARTY_LICENSES.txt](lib/THIRD_PARTY_LICENSES.txt). Diecast Diorama Maker isn't affiliated with any car or diecast brand.
