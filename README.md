@@ -4,9 +4,7 @@
 
 **Your 1/64 cars deserve better than a shelf. Design their world, print it in 3D, and change it whenever the collection grows.**
 
-[Try it on Aleph](https://alephstore.app/#/game/b35618d4-2fed-4619-b5c2-ed245cda0468) · [Run it yourself](#run-it) · [Printing guide](#printing-guide)
-
-> The Aleph version is for trying the app out. File downloads don't work there yet, so run it from this repo when you want STL or 3MF files.
+[Run it](#run-it) · [Your first module](#your-first-module) · [Printing guide](#printing-guide)
 
 You know the feeling. You hunt down the casting, open the box, admire it for a minute... and then it goes on the shelf, lined up with all the others.
 
